@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="uk">
+<head>
+	<!--#include virtual="/static/includes/header.htm"-->
+	<title>Авто.Казка</title>
+	<link rel="stylesheet" href="/static/css/ac_plate.css">
+</head>
+<body>
+	<div class="container pt-3">
+		<div id="alertPlace"></div>
+		<form id="form_plate" class="row g-3 needs-validation py-3" novalidate>
+			<div class="col">
+				<label for="acPlate" class="form-label">Пошук авто за номером:</label>
+				<input type="text" id="acPlate" name="plate" class="form-control form-control-lg" dir="ltr" spellcheck=false autocorrect="off" autocomplete="off" autocapitalize="off" maxlength="10" required>
+			</div>
+		</form>
+		<div class="col-md-12">
+			<div id="resPlate"></div>
+		</div>
+	</div>
+
+	<!--#include virtual="/static/includes/footer.htm"-->
+	<script src="/static/js/autoComplete.min.js"></script>
+	<script>
+		let	acPlate = document.getElementById("acPlate");
+		let	Auto = document.getElementById("resPlate");
+		acPlate.addEventListener('input', event => {
+			Auto.innerHTML = '';
+		}, false)
+	</script>
+	<script src="/static/js/ac_plate.js"></script>
+</body>
+</html>
+
