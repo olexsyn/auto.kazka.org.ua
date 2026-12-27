@@ -51,8 +51,8 @@
 }
 
 .acPlate_wrapper > ul > li::selection {
-  color: rgba(#ffffff, 0);
-  background-color: rgba(#ffffff, 0);
+  color: transparent;
+  background-color: transparent;
 }
 
 .acPlate_wrapper > ul > li:hover {
@@ -68,8 +68,8 @@
 }
 
 .acPlate_wrapper > ul > li mark::selection {
-  color: rgba(#ffffff, 0);
-  background-color: rgba(#ffffff, 0);
+  color: transparent;
+  background-color: transparent;
 }
 
 .acPlate_wrapper > ul > li[aria-selected="true"] {

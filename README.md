@@ -27,7 +27,7 @@ auto.kazka.org.ua/
 ├── static/
 │   ├── css/
 │   ├── js/
-│   ├── images/
+│   ├── img/
 │   └── includes/
 └── public/
     ├── favicon.ico

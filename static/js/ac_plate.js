@@ -7,11 +7,16 @@ const autoCompletePLT = new autoComplete({
 				document.getElementById("acPlate").setAttribute("placeholder", "Завантаження номерів...");
 				//const source = await fetch("/data/plates.json?v=" + Math.floor(Date.now() / 36000));
 				const source = await fetch("/data/plates.json");
+				if (!source.ok) throw new Error(`HTTP ${source.status}`);
 				const data = await source.json();
 				document.getElementById("acPlate").setAttribute("placeholder", autoCompletePLT.placeHolder);
 				return data;
 			} catch (error) {
-				return error;
+				console.error(error);
+				document.getElementById("acPlate").setAttribute("placeholder", "Помилка завантаження");
+				document.getElementById("alertPlace").innerHTML =
+					'<div class="alert alert-danger">Не вдалося завантажити дані. Оновіть сторінку пізніше.</div>';
+				return [];
 			}
 		},
 		keys: ['lb'],
