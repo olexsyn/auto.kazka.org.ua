@@ -36,23 +36,28 @@ auto.kazka.org.ua/
 ```
 
 `public/` - каталог для статичних сторінок, які працюють на Nginx без Flask.
+
 `static/includes/` - частини html-коду з яких складається сторінка `index.html`.
+
 файли зі `static/css/` і `static/js/` також є необхідними для `index.html`.
+
 js-скрипт `/static/js/ac_plate.js` використовує файл `data/plates.json`.
+
 В `data/plates.json` записані дані автівок:
 ```
 ...
 {"lb":"03HB3410","ac":"1","ad":"Seat","mo":"LEON","co":"GRA","ho":"5"}
 ...
 ```
-"lb" - номер,
-"ac" - доступ 1 або заборона 0,
-"ad" - бренд виробника автівки,
-"mo" - модель автівки,
-"co" - колір,
-"ho" - будинок (1-9)
+- "lb" - номер,
+- "ac" - доступ 1 або заборона 0,
+- "ad" - бренд виробника автівки,
+- "mo" - модель автівки,
+- "co" - колір,
+- "ho" - будинок (1-9)
 
 Я використовую сторонній модуль https://tarekraafat.github.io/autoComplete.js для візуалізації пошуку в input. Можливо, модуль вже змінився за декілька років, я не знаю.
+
 Пам'ятаю, коли я переходив на Bootstrap v.5, мені прийшлося дещо змінити в його оригінальному css, щоб поле і випадаюче меню виглядали коректно.
 
 ## Задача на зараз
@@ -68,6 +73,7 @@ js-скрипт `/static/js/ac_plate.js` використовує файл `data
 ### Notes
 
 The default branch has been renamed!
+
 `master` is now named `prod`
 
 If you have a local clone, you can update it by running the following commands.
